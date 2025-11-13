@@ -1,0 +1,60 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    background-color: bisque;
+}
+
+main{
+    height: 100vh;
+}
+
+header{
+    height: 8vh;
+    border: 2px solid red;
+    display: flex;
+}
+
+header .logo{
+    height: 100%;
+    width: 25%;
+    border: 1px solid blue;
+}
+
+header nav{
+    height: 100%;
+    width: 25%;
+    border: 1px solid black;
+}
+
+header .icons{
+    height: 100%;
+    width: 25%;
+    border: 1px solid orange;
+}
+
+header .shopping{
+    height: 100%;
+    width: 25%;
+    border: 1px solid aqua;
+}
+
+section{
+    height: 72vh;
+    border: 2px solid blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url();
+}
+
+footer{
+    height: 20vh;
+    border: 2px solid red;
+}
